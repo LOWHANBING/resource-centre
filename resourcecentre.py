@@ -1,6 +1,5 @@
-# ============================================================
-# Resource Centre System
-# ============================================================
+def print_header(message):
+    print_header("Add an item")
 
 MENU_MIN = 0
 MENU_MAX = 5
